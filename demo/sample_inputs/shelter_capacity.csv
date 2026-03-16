@@ -1,0 +1,9 @@
+shelter_name,location,capacity,current_occupancy,status,notes
+Sonoma County Fairgrounds,Petaluma,800,480,Open,Primary shelter - pets welcome
+Windsor High School,Windsor,400,240,Open,Family shelter - meals provided
+Napa Valley College,Napa,600,360,Open,Secondary shelter
+Healdsburg Community Center,Healdsburg,200,50,Open,Medical support on-site
+Ukiah Civic Center,Ukiah,300,0,Standby,Mendocino County overflow
+Santa Rosa Veterans Building,Santa Rosa,150,90,Open,Seniors priority
+Cloverdale Community Center,Cloverdale,100,0,Standby,Northern Sonoma overflow
+Sebastopol Community Center,Sebastopol,200,80,Open,Accepting evacuees
